@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cafe Paris</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+   
+    <h1>Cafe Paris</h1>
+<p id="eslogan">Un momento de relax</p>
+<ul>
+    <li><a href="index.html">Principal</a></li>
+    <li><a href="carta.html">Nuestra Carta</a></li>
+    <li><a href="contacto.html">Contácte con nosotros</a></li>
+</ul>
+<h2>Contácte con Nosotros</h2>
+<form action="procesacontacto.php">
+    <p>
+        <label for="nom">Nombre y Apellidos:</label>
+        <input type="text" maxlength="6" required placeholder="Escriba su nombre y apellidos" name="nombre" id="nom">
+    </p>
+    <p>
+        <label for="fecha-nacimiento">Fecha de Nacimiento:</label>
+        <input type="date" name="fecha-nacimiento" required name="Fecha de Nacimiento" id="fecha-nacimiento">
+    </p>
+    <p>
+    <label for="">Suele consumir:</label>
+        <label for="cafe">Cafe</label>
+        <input type="radio" value="C" id="cafe" name="consume">
+        <label for="te">Té</label>
+        <input type="radio" value="T" id="te" name="consume">
+        <label for="ambos">Ambos</label>
+        <input type="radio" name="consume" id="ambos" value="A">
+    </p>
+    <p>
+        <label for="num-cafe">Edad:</label>
+        <input type="number" name="num-cafe" id="number" min="1" max="5">
+    </p>
+    <p>
+        <label for="prov">Seleccione su cafetería:</label>
+        <select name="prov" id="prov">
+            <option selected value="Ma">Madrid</option>
+            <option value="Ba">Barcelona</option>
+            <option value="Se">Sevilla</option>
+        </select>
+    </p>
+    <p>
+        <input type="checkbox" name="deseo" id="deseo">
+        <label for="deseo">Deseo recibir información sobre novedades y ofertas</label>
+    </p> 
+    <p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Reiniciar">
+    </p>  
+    </form>
